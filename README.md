@@ -22,16 +22,6 @@
 ## Tech Stack
 
 <p align="left">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/mysql-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" width="50"/>
-  <img src="https://techstack-generator.vercel.app/github-icon.svg" width="50"/>
   <img src="https://skillicons.dev/icons?i=php,nodejs,spring,flask,fastapi,express,nextjs,tailwind,mongodb,postgresql,azure,gcp,firebase,cloudflare,git,figma,idea,vscode,postman,linux" />
 </p>
 
