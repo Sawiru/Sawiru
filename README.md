@@ -13,9 +13,9 @@
 <div align="center">
 
   <div style="display: inline-block; text-align: left; margin-right: 20px;">
-    💻 A Computer Science Undergraduate <br>
-    🧩 ML & Soft Eng Enthusiast <br>
-    📫 How to reach me <b>sawirudw@gmail.com</b>
+     A Computer Science Undergraduate <br>
+     ML & Soft Eng Enthusiast <br>
+     How to reach me <b>sawirudw@gmail.com</b>
   </div>
 </div>
 
