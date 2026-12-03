@@ -35,9 +35,9 @@
     </td>
     <td width="60%" valign="top">
       <p><strong>Name</strong> · Sawiru Wimalatunge<br>
-      <strong>Role</strong> · Computer Science undergraduate; software developer<br>
+      <strong>Role</strong> · Computer Science undergraduate & software Engineer<br>
       <strong>Focus</strong> · Software Engineering, Artificial Intelligence, Web Development<br>
-      <strong>Goal</strong> · Build useful software that makes an impact</p>
+      <strong>Goal</strong> · Building useful software that makes an impact</p>
       <p><strong>Technical Skills</strong></p>
       <p><strong>Language</strong> · PHP<br>
       <strong>Runtime</strong> · Node.js<br>
