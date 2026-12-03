@@ -34,7 +34,6 @@
 .  .  .     .  .  ..  .    .  .     ..... ..</pre>
     </td>
     <td width="60%" valign="top">
-      <p><strong>sawiru@github</strong></p>
       <p><strong>Name</strong> · Sawiru Wimalatunge<br>
       <strong>Role</strong> · Computer Science undergraduate; software developer<br>
       <strong>Focus</strong> · Software Engineering, Artificial Intelligence, Web Development<br>
