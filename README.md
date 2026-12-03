@@ -1,11 +1,41 @@
 <table>
   <tr>
     <td width="40%" align="center" valign="top">
-      <img src="assets/sawiru-dot-portrait.gif" alt="Dots progressively assemble into a portrait of Sawiru Wimalatunge" width="240">
+      <pre>                     . .
+              ...............   .
+           .. ............... ....
+         .................. .........
+       .......... ........ ............
+      ................... .  .......... .
+     ..................       . ........
+     ................       . .. . .....
+    ........ .. ..... . ..   ....  .....
+     ............. ....  .  ...  . ....
+     ......  ...........    ...     ...
+     .............   .. ..  . .     ...
+     ......   ..   ... ...  .   ...  .
+       .. .   .      ... .   . .
+       .. ...     ...  .  .  .. . .
+          . ...  ...  .  ..... .
+         .     ......  .. .   . .
+          .. .......     .
+            ...... .... . .. .  .
+           .... .  ..  . ..     .
+            ...... ......     .
+           .....   ......  . ..
+        .....    .. ... .... ..
+. ..... ..   ..  . . .... .   .
+....       . .  ... ..   .  .  .  .  . . .
+  ...          ..      .       .        . .  .
+  ..... .   .    .    ..    ...  .    .     .
+..  .....        .           . .            ..
+.  .   .    .  .  .        . . . .
+         .  ..       ..    .. .          . . .
+.  .  .     .  .  ..  .    .  .     ..... ..</pre>
     </td>
     <td width="60%" valign="top">
       <p><strong>Name</strong> · Sawiru Wimalatunge<br>
-      <strong>Role</strong> · Computer Science undergraduate &amp; software Engineer<br>
+      <strong>Role</strong> · Computer Science undergraduate & software Engineer<br>
       <strong>Focus</strong> · Software Engineering, Artificial Intelligence, Web Development<br>
       <strong>Goal</strong> · Building useful software that makes an impact</p>
       <p><strong>Technical Skills</strong></p>
