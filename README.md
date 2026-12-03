@@ -5,8 +5,7 @@
       <strong>Focus</strong> · Software Engineering, Artificial Intelligence, Web Development<br>
       <strong>Goal</strong> · Building useful software that makes an impact</p>
       <p><strong>Technical Skills</strong></p>
-      <p><strong>Language</strong> · PHP<br>
-      <strong>Runtime</strong> · Node.js<br>
+      <p><strong>Language</strong> · Java / Python / TypeScript / React / PHP<br>
       <strong>Web</strong> · Spring / Flask / FastAPI / Express / Next.js / Tailwind CSS<br>
       <strong>Databases</strong> · MongoDB / PostgreSQL<br>
       <strong>AI &amp; Data</strong> · TensorFlow / PyTorch / scikit-learn / OpenCV / NumPy / pandas / Matplotlib<br>
