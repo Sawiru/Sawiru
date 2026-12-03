@@ -1,6 +1,5 @@
 <table>
   <tr>    
-    <td width="60%" valign="top">
       <p><strong>Name</strong> · Sawiru Wimalatunge<br>
       <strong>Role</strong> · Computer Science undergraduate & software Engineer<br>
       <strong>Focus</strong> · Software Engineering, Artificial Intelligence, Web Development<br>
@@ -20,6 +19,5 @@
       <p><strong>GitHub Activity</strong></p>
       <p><strong>Repositories</strong> · <a href="https://github.com/Sawiru?tab=repositories">browse projects</a><br>
       <strong>Contributions</strong> · <a href="https://github.com/Sawiru">view activity</a></p>
-    </td>
   </tr>
 </table>
