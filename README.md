@@ -1,7 +1,7 @@
 <table>
   <tr>    
       <p><strong>Name</strong> · Sawiru Wimalatunge<br>
-      <strong>Role</strong> · Computer Science undergraduate & software Engineer<br>
+      <strong>Role</strong> · Computer Science undergraduate & Software Engineer<br>
       <strong>Focus</strong> · Software Engineering, Artificial Intelligence, Web Development<br>
       <strong>Goal</strong> · Building useful software that makes an impact</p>
       <p><strong>Technical Skills</strong></p>
